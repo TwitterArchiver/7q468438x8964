@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1922574083348414464",
+    "conversation_id": "2126510657298395436",
+    "created_at": "2026-11-28T02:57:04.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T03:57:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126510657298395436"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/katanazt/statu…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/katanazt/status/2126219268845113647",
+          "start": 28,
+          "url": "https://t.co/5fpklXUzEL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126510657298395436",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126219268845113647",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "這種影片到底是想幹啥。我看到了只覺得浪費紙啊啊啊啊啊。 https://t.co/5fpklXUzEL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 98545,
+        "height": 1280,
+        "media_key": "13_2126218931107139584",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126218931107139584/img/y9rTSMe0K9K8VYgv.jpg",
+        "public_metrics": {
+          "view_count": 294810
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126218931107139584/vid/avc1/320x568/ZAg8wKQ19F0rDxJn.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126218931107139584/vid/avc1/480x852/hGzCHDDX-M2c_J3o.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126218931107139584/vid/avc1/720x1280/MjTHNN1EwvkFDBFy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126218931107139584/pl/jUf2x4LR4-s8QFdE.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1922574083348414464",
+        "conversation_id": "2126510657298395436",
+        "created_at": "2026-11-28T02:57:04.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:57:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126510657298395436"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/katanazt/statu…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/katanazt/status/2126219268845113647",
+              "start": 28,
+              "url": "https://t.co/5fpklXUzEL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126510657298395436",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126219268845113647",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "這種影片到底是想幹啥。我看到了只覺得浪費紙啊啊啊啊啊。 https://t.co/5fpklXUzEL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126218931107139584"
+          ]
+        },
+        "author_id": "1853426247831068672",
+        "conversation_id": "2126219268845113647",
+        "created_at": "2026-11-27T07:39:11.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:39:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126219268845113647"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6HgNWhp4py",
+              "end": 23,
+              "expanded_url": "https://x.com/katanazt/status/2126219268845113647/video/1",
+              "media_key": "13_2126218931107139584",
+              "start": 0,
+              "url": "https://t.co/6HgNWhp4py"
+            },
+            {
+              "display_url": "x.com/fsedholy/statu…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/fsedholy/status/2126216463312880105",
+              "start": 24,
+              "url": "https://t.co/rxU4tKM0uu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126219268845113647",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2126218931107139584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 164,
+          "impression_count": 676023,
+          "like_count": 1589,
+          "quote_count": 23,
+          "reply_count": 368,
+          "retweet_count": 336
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126216463312880105",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/6HgNWhp4py https://t.co/rxU4tKM0uu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-05-14T08:46:02.000Z",
+        "description": "共情之神\n \n最最最最最最爱的宝宝 @QianQian_8964_\n\nHOPE HAS OVERDISED",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 18,
+                "username": "QianQian_8964_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cleaningfounta…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cleaningfountain",
+                "start": 0,
+                "url": "https://t.co/cEoqqH1PbX"
+              }
+            ]
+          }
+        },
+        "id": "1922574083348414464",
+        "is_identity_verified": false,
+        "location": "1q84",
+        "most_recent_tweet_id": "2126510657298395436",
+        "name": "1.538964",
+        "pinned_tweet_id": "2065977354497978500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922574083348414464/1784892530",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080615714399092736/jHgp3BCR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 786,
+          "following_count": 3262,
+          "like_count": 23101,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 5709
+        },
+        "url": "https://t.co/cEoqqH1PbX",
+        "username": "7q468438x8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T13:19:00.000Z",
+        "description": "let me live, too.",
+        "id": "1853426247831068672",
+        "is_identity_verified": true,
+        "location": "Muskoka Lakes, Ontario",
+        "most_recent_tweet_id": "2126219268845113647",
+        "name": "nana",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853426247831068672/1748627165",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1928508296513859587/gI9Xikt7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4808,
+          "following_count": 787,
+          "like_count": 204217,
+          "listed_count": 4,
+          "media_count": 616,
+          "tweet_count": 208308
+        },
+        "url": "",
+        "username": "katanazt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
